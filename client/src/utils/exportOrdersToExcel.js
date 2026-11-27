@@ -259,9 +259,9 @@ export const handleExport = async ({
       {
         No: "",
         NAMA: "",
-        S: "Novy",
-        JUMLAH: HitungBanyakOrderSales("Novy"),
-        "SETOR 1": rupiah(hitungJumlahPendapatan("Novy")),
+        S: "Yuli",
+        JUMLAH: HitungBanyakOrderSales("Yuli"),
+        "SETOR 1": rupiah(hitungJumlahPendapatan("Yuli")),
       },
       {
         No: "",
@@ -273,16 +273,16 @@ export const handleExport = async ({
       {
         No: "",
         NAMA: "",
-        S: "Azhan",
-        JUMLAH: HitungBanyakOrderSales("Azhan"),
-        "SETOR 1": rupiah(hitungJumlahPendapatan("Azhan")),
+        S: "Alfin",
+        JUMLAH: HitungBanyakOrderSales("Alfin"),
+        "SETOR 1": rupiah(hitungJumlahPendapatan("Alfin")),
       },
       {
         No: "",
         NAMA: "",
-        S: "Zul",
-        JUMLAH: HitungBanyakOrderSales("Zul"),
-        "SETOR 1": rupiah(hitungJumlahPendapatan("Zul")),
+        S: "Fahmi",
+        JUMLAH: HitungBanyakOrderSales("Fahmi"),
+        "SETOR 1": rupiah(hitungJumlahPendapatan("Fahmi")),
       },
       {
         No: "",

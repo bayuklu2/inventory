@@ -1757,10 +1757,10 @@ const Cashier = () => {
                     <option value="Tim_Toko">Tim_Toko</option>
                     <option value="Dika">Dika</option>
                     <option value="Hikma">Hikma</option>
-                    <option value="Novy">Novy</option>
+                    <option value="Yuli">Yuli</option>
                     <option value="Mahdi">Mahdi</option>
-                    <option value="Azhan">Azhan</option>
-                    <option value="Zul">Zul</option>
+                    <option value="Alfin">Alfin</option>
+                    <option value="Fahmi">Fahmi</option>
                     <option value="Anto">Anto</option>
                   </select>
                 </div>

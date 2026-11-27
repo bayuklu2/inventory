@@ -66,10 +66,10 @@ const Orders = () => {
     "Tim_Toko",
     "Dika",
     "Hikma",
-    "Novy",
+    "Yuli",
     "Mahdi",
-    "Azhan",
-    "Zul",
+    "Alfin",
+    "Fahmi",
     "Anto",
   ];
 
